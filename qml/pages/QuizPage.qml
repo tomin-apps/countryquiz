@@ -22,16 +22,21 @@ Page {
     property var correctAnswers: new Array
     property var selectedAnswers: new Array
     property var times: new Array
+    // Set once an answer has been given. Unlike closeTimer.running this
+    // stays true after the timer fires, so the page cannot be answered
+    // again while it is being replaced (see closeInSecond()).
+    property bool answered: false
 
     // TODO: How to avoid height changes when the keyboard appears the first time?
     readonly property int availableHeight: expertMode && saved.keyboardRectangleY > 0 ? saved.keyboardRectangleY : height
     readonly property int count: indices.length
     readonly property bool expertMode: setup.choicesCount === 0
     readonly property int index: indices[current - 1]
-    readonly property bool finished: closeTimer.running
+    readonly property bool finished: answered
 
     function closeInSecond(index) {
         if (!finished) {
+            answered = true
             closeTimer.selectedIndex = index
             closeTimer.running = true
         }
