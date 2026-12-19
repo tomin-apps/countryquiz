@@ -19,9 +19,13 @@
 #include "statsmodel.h"
 #include "stringhelper.h"
 
+#define _QUOTE(word) #word
+#define QUOTE(word) _QUOTE(word)
+
 int main(int argc, char *argv[])
 {
     QScopedPointer<QGuiApplication> app(SailfishApp::application(argc, argv));
+    app->setApplicationVersion(QUOTE(VERSION));
     QScopedPointer<QQuickView> view(SailfishApp::createView());
 
     QTranslator eeTranslator;

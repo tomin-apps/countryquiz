@@ -35,9 +35,9 @@ or Shared device mode and you can find out who knows the countries the best.
 %build
 
 %ifarch i486
-%qmake5 CONFIG+=no_multiprocessing
+%qmake5 VERSION=%{version} CONFIG+=no_multiprocessing
 %else
-%qmake5
+%qmake5 VERSION=%{version}
 %endif
 
 %make_build

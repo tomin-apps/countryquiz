@@ -23,8 +23,9 @@ Page {
             PageHeader {
                 //% "About"
                 title: qsTrId("countryquiz-he-about")
-                //% "Country Quiz"
-                description: qsTrId("countryquiz-la-app_name")
+                //: Name of this application, %1 is version number
+                //% "Country Quiz %1"
+                description: qsTrId("countryquiz-la-app_name_and_version").arg(Qt.application.version)
                 height: Math.max(implicitHeight, icon.height + Theme.paddingLarge)
                 leftMargin: Theme.horizontalPageMargin + Theme.paddingLarge
                 rightMargin: Theme.paddingLarge + icon.width + Theme.horizontalPageMargin

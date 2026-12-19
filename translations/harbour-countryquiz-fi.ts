@@ -133,9 +133,13 @@
     </message>
     <message id="countryquiz-la-app_name">
         <location filename="../qml/harbour-countryquiz.qml" line="128"/>
-        <location filename="../qml/pages/AboutPage.qml" line="27"/>
         <source>Country Quiz</source>
         <translation>Valtiovisa</translation>
+    </message>
+    <message id="countryquiz-la-app_name_and_version">
+        <location filename="../qml/pages/AboutPage.qml" line="28"/>
+        <source>Country Quiz %1</source>
+        <translation>Valtiovisa %1</translation>
     </message>
     <message id="countryquiz-la-countries">
         <location filename="../qml/harbour-countryquiz.qml" line="196"/>
